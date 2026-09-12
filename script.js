@@ -136,7 +136,7 @@
     reducedMotion ? finish() : setTimeout(finish, 250);
   };
 
-  document.querySelectorAll('.phone img').forEach((img) => {
+  document.querySelectorAll('.phone img, .browser img').forEach((img) => {
     img.addEventListener('click', () => openLightbox(img));
   });
 

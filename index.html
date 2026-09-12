@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Julian Hinxlage — Mobile &amp; Full-Stack Engineer</title>
-<meta name="description" content="Julian Hinxlage builds and ships mobile apps end to end — React Native (Expo) front ends on Node.js backends. Elbsociety is live on the App Store and Google Play. Available for freelance and contract work.">
+<title>Julian Hinxlage — React &amp; React Native Engineer</title>
+<meta name="description" content="Julian Hinxlage builds and ships web and mobile apps end to end — React and React Native front ends on Node.js backends. Elbsociety is live on the App Store and Google Play. Available for freelance and contract work.">
 <meta name="author" content="Julian Hinxlage">
-<meta property="og:title" content="Julian Hinxlage — Mobile &amp; Full-Stack Engineer">
+<meta property="og:title" content="Julian Hinxlage — React &amp; React Native Engineer">
 <meta property="og:description" content="I take products from first concept to App Store release on my own: interface, backend, infrastructure, release.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/elbsociety-1.png">
@@ -48,20 +48,20 @@
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="wrap hero-inner">
     <p class="eyebrow reveal"><span class="dot"></span>Available for freelance &amp; contract work</p>
-    <h1 class="reveal d1">I design and ship<br><span class="grad">mobile apps <br class="br-m">end to end.</span></h1>
+    <h1 class="reveal d1">I design and ship<br><span class="grad">web &amp; mobile apps<br>end to end.</span></h1>
     <p class="lede reveal d2">
-      I'm Julian Hinxlage, a React&nbsp;Native and full-stack engineer. I take products from the
-      first idea to a release in the App Store on my own — interface, backend, infrastructure,
-      and everything in between.
+      I'm Julian Hinxlage, a React and React&nbsp;Native engineer working across the full stack.
+      I take products from the first idea to a live release on my own — interface, backend,
+      infrastructure, and everything in between.
     </p>
     <div class="hero-actions reveal d3">
       <a class="btn btn-primary" href="#work">See the work</a>
       <a class="btn btn-ghost" href="#contact">Get in touch</a>
     </div>
     <ul class="hero-facts reveal d4">
-      <li><strong>Live</strong><span>App Store &amp; Google Play</span></li>
+      <li><strong>Live</strong><span>App Store, Google Play &amp; web</span></li>
       <li><strong>Self-directed</strong><span>Concept to release</span></li>
-      <li><strong>Stack</strong><span>React Native · Node.js</span></li>
+      <li><strong>Stack</strong><span>React · React Native · Node.js</span></li>
     </ul>
   </div>
 </section>
@@ -141,85 +141,98 @@
   </div>
   </section>
 
-<!-- ───────────────────── Further apps ───────────────────── -->
+<!-- ───────────────────── Featured web projects ───────────────────── -->
 <section class="section apps">
   <div class="wrap">
-    <p class="section-label reveal">Further apps</p>
+    <p class="section-label reveal">Further projects</p>
 
-    <!-- Einleben -->
+    <!-- BeatGen -->
     <article class="app-row reveal">
       <div class="proj-head compact">
         <div>
-          <h2>Einleben</h2>
-          <p class="proj-sub">Relocation companion for newcomers to Germany</p>
+          <h2>BeatGen</h2>
+          <p class="proj-sub">AI music generation, from Claude straight into a piano roll</p>
         </div>
-        <span class="badge">Built, unreleased</span>
+        <span class="badge badge-live"><span class="dot"></span>Live</span>
       </div>
 
       <div class="proj-copy">
         <div class="copy-main">
           <p>
-            Moving to Germany means visas, blocked accounts, registrations and insurance — a pile
-            of bureaucracy with no obvious order. Einleben turns it into a guided journey: every
-            step shows what it costs, how long it takes, which documents it needs and what to watch
-            out for. Documents and appointments are tracked alongside, so nothing gets lost.
+            BeatGen turns a description into a song and plays it back in a browser piano-roll
+            editor — drums, bass, chords and leads as editable tracks. It also ships as an MCP
+            connector: add it to Claude, ask for a track, and the result appears in BeatGen, where
+            it can be tweaked, regenerated and exported.
           </p>
         </div>
         <aside class="copy-side">
           <div class="block">
             <h3>Stack</h3>
             <ul class="stack">
-              <li>React Native (Expo)</li>
+              <li>React</li>
               <li>Node.js</li>
+              <li>MCP</li>
+              <li>Web Audio</li>
             </ul>
+          </div>
+          <div class="block">
+            <h3>Try it</h3>
+            <div class="store-links">
+              <a class="btn btn-ghost" href="https://beatgen.hinxtech.com/" target="_blank" rel="noopener">beatgen.hinxtech.com <span class="arrow">↗</span></a>
+            </div>
           </div>
         </aside>
       </div>
 
-      <div class="shots" data-drag>
-        <figure class="phone"><img src="assets/einleben-1.png" alt="Einleben journey overview with progress" loading="lazy"><figcaption>Journey</figcaption></figure>
-        <figure class="phone"><img src="assets/einleben-2.png" alt="Einleben visa step with prerequisites" loading="lazy"><figcaption>Step details</figcaption></figure>
-        <figure class="phone"><img src="assets/einleben-3.png" alt="Einleben step with common mistakes and appointments" loading="lazy"><figcaption>Pitfalls &amp; dates</figcaption></figure>
-        <figure class="phone"><img src="assets/einleben-4.png" alt="Einleben document tracker" loading="lazy"><figcaption>Documents</figcaption></figure>
-        <figure class="phone"><img src="assets/einleben-6.png" alt="Einleben profile" loading="lazy"><figcaption>Profile</figcaption></figure>
+      <div class="shots-web">
+        <figure class="browser wide"><img src="assets/beatgen-2.png" alt="Claude composing a song through the BeatGen MCP connector" loading="lazy"><figcaption>Composing from Claude via MCP</figcaption></figure>
+        <figure class="browser"><img src="assets/beatgen-3.png" alt="BeatGen piano roll editor with four tracks" loading="lazy"><figcaption>Piano roll editor</figcaption></figure>
+        <figure class="browser"><img src="assets/beatgen.png" alt="BeatGen start page with MCP connector link" loading="lazy"><figcaption>Connector setup</figcaption></figure>
       </div>
     </article>
 
-    <!-- Orbit -->
+    <!-- Gideon -->
     <article class="app-row reveal">
       <div class="proj-head compact">
         <div>
-          <h2>Orbit</h2>
-          <p class="proj-sub">A CRM for your personal network</p>
+          <h2>Gideon</h2>
+          <p class="proj-sub">Personal AI agents as a service</p>
         </div>
-        <span class="badge">Built, unreleased</span>
+        <span class="badge badge-live"><span class="dot"></span>Live</span>
       </div>
 
       <div class="proj-copy">
         <div class="copy-main">
           <p>
-            Contacts, meetings and notes in one structure: who you met, where, when and what was
-            said. Every contact keeps a timeline, activities can be tagged with the people who were
-            there, and everything stays searchable. Made for people in sales and marketing whose
-            network is the job — and for whom a phone address book was never enough.
+            Gideon lets you deploy your own AI assistant: pick a model and a personality, switch on
+            the skills it may use — email, Trello, Telegram, Google Drive — and start it. From then
+            on it runs as your own agent — reachable directly in Telegram, with a console to
+            watch what it's doing — and acts on your tools instead of just answering.
           </p>
         </div>
         <aside class="copy-side">
           <div class="block">
             <h3>Stack</h3>
             <ul class="stack">
-              <li>React Native (Expo)</li>
+              <li>React</li>
               <li>Node.js</li>
+              <li>LLM agents &amp; tools</li>
+              <li>Docker</li>
             </ul>
+          </div>
+          <div class="block">
+            <h3>Try it</h3>
+            <div class="store-links">
+              <a class="btn btn-ghost" href="https://gideon.hinxtech.com/" target="_blank" rel="noopener">gideon.hinxtech.com <span class="arrow">↗</span></a>
+            </div>
           </div>
         </aside>
       </div>
 
-      <div class="shots" data-drag>
-        <figure class="phone"><img src="assets/orbit-1.png" alt="Orbit contact list with filters" loading="lazy"><figcaption>Contacts</figcaption></figure>
-        <figure class="phone"><img src="assets/orbit-2.png" alt="Orbit contact detail with context and timeline" loading="lazy"><figcaption>Profile</figcaption></figure>
-        <figure class="phone"><img src="assets/orbit-3.png" alt="Orbit activity feed" loading="lazy"><figcaption>Activity</figcaption></figure>
-        <figure class="phone"><img src="assets/orbit-4.png" alt="Orbit activity editor tagging contacts" loading="lazy"><figcaption>Tag people</figcaption></figure>
+      <div class="shots-web">
+        <figure class="browser wide"><img src="assets/gideon-3.png" alt="Gideon agent detail with status, configuration and active skills" loading="lazy"><figcaption>Agent status, configuration &amp; active skills</figcaption></figure>
+        <figure class="browser"><img src="assets/gideon-2.png" alt="Gideon dashboard listing deployed agents" loading="lazy"><figcaption>Deployed agents</figcaption></figure>
+        <figure class="browser"><img src="assets/gideon-1.png" alt="Gideon landing page" loading="lazy"><figcaption>gideon.hinxtech.com</figcaption></figure>
       </div>
     </article>
   </div>
@@ -230,28 +243,34 @@
   <div class="wrap">
     <p class="section-label reveal">Other work</p>
     <p class="section-intro reveal">
-      Before and beside the app work: AI products, machine learning, graphics and game engine
+      Further apps I've built, plus earlier work in machine learning, graphics and game engine
       programming, and quantitative finance.
     </p>
 
     <div class="cards">
-      <a class="card reveal" href="https://beatgen.hinxtech.com/" target="_blank" rel="noopener">
-        <div class="card-img"><img src="assets/beatgen-2.png" alt="BeatGen piano roll editor driven from Claude" loading="lazy"></div>
-        <div class="card-body">
-          <h3>BeatGen <span class="arrow">↗</span></h3>
-          <p>Music generation driven straight from Claude through an MCP connector, with a browser piano-roll editor for the result.</p>
-          <span class="tag">AI · Audio</span>
+      <div class="card reveal">
+        <div class="card-img duo">
+          <img src="assets/einleben-1.png" alt="Einleben journey overview" loading="lazy">
+          <img src="assets/einleben-4.png" alt="Einleben document tracker" loading="lazy">
         </div>
-      </a>
+        <div class="card-body">
+          <h3>Einleben</h3>
+          <p>Relocation companion for newcomers to Germany: visa and bureaucracy as a guided journey, with documents and appointments tracked per step.</p>
+          <span class="tag">React Native · Unreleased</span>
+        </div>
+      </div>
 
-      <a class="card reveal" href="https://gideon.hinxtech.com/" target="_blank" rel="noopener">
-        <div class="card-img"><img src="assets/gideon-1.png" alt="Gideon personal AI assistant" loading="lazy"></div>
-        <div class="card-body">
-          <h3>Gideon <span class="arrow">↗</span></h3>
-          <p>A personal AI assistant connected to your own tools and documents, reachable from every platform you already use.</p>
-          <span class="tag">AI · Full-stack</span>
+      <div class="card reveal">
+        <div class="card-img duo">
+          <img src="assets/orbit-1.png" alt="Orbit contact list" loading="lazy">
+          <img src="assets/orbit-2.png" alt="Orbit contact profile with timeline" loading="lazy">
         </div>
-      </a>
+        <div class="card-body">
+          <h3>Orbit</h3>
+          <p>A CRM for your personal network: contacts, meetings and notes on one timeline, built for people whose network is the job.</p>
+          <span class="tag">React Native · Unreleased</span>
+        </div>
+      </div>
 
       <a class="card reveal" href="https://julianhinxlage.github.io/quant-results/" target="_blank" rel="noopener">
         <div class="card-img"><img src="assets/backtest.png" alt="Backtest explorer showing strategy results" loading="lazy"></div>
@@ -287,12 +306,12 @@
         products that people actually open every day.
       </p>
       <p>
-        In practice that means React Native apps with a Node backend behind them — designed, built,
-        deployed and released by one person. I'm currently taking on freelance and contract work
-        for full-stack and mobile app development.
+        In practice that means React web apps and React Native mobile apps with a Node backend
+        behind them — designed, built, deployed and released by one person. I'm currently taking
+        on freelance and contract work for web, mobile and full-stack development.
       </p>
       <ul class="stack">
-        <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Node.js</li>
+        <li>React</li><li>React Native</li><li>Expo</li><li>TypeScript</li><li>Node.js</li>
         <li>Express</li><li>Docker</li><li>C++</li><li>Python</li>
       </ul>
     </div>
