@@ -59,21 +59,32 @@
     .map((link) => document.querySelector(link.getAttribute('href')))
     .filter(Boolean);
 
-  if (sections.length && 'IntersectionObserver' in window) {
+  // Scroll-based instead of IntersectionObserver: the project sections are much taller than
+  // the viewport, so their visible ratio never reached a threshold and they never got marked.
+  if (sections.length) {
     const setActive = (id) => {
       links.forEach((link) => {
         link.classList.toggle('active', link.getAttribute('href') === '#' + id);
       });
     };
 
-    const sectionObserver = new IntersectionObserver((entries) => {
-      const visible = entries
-        .filter((e) => e.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-      if (visible) setActive(visible.target.id);
-    }, { threshold: [0.15, 0.5], rootMargin: '-20% 0px -50% 0px' });
+    const update = () => {
+      const probe = window.innerHeight * 0.3;
+      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+      let current = null;
+      if (atBottom) {
+        current = sections[sections.length - 1];
+      } else {
+        sections.forEach((section) => {
+          if (section.getBoundingClientRect().top <= probe) current = section;
+        });
+      }
+      setActive(current ? current.id : null);
+    };
 
-    sections.forEach((section) => sectionObserver.observe(section));
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
   }
 
   /* ---------- Screenshot rows: drag to scroll on pointer devices ---------- */
